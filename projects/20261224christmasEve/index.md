@@ -9,11 +9,11 @@ Potato omelette
 Chablis
 
 Brasato al Barolo
-Fondant potatoes
+Polenta
 Barolo
 or
 Peposo
-Mashed potatoes
+Polenta
 Chianti (Carmignano?)
 
 Chocolate panna cota
