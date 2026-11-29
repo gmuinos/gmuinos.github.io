@@ -8,11 +8,7 @@ Riesling and Canarian red
 Potato omelette
 Chablis
 
-Brasato al Barolo
-Polenta
-Barolo
-or
-Peposo
+Spezzatino di manzo
 Polenta
 Chianti (Carmignano?)
 
