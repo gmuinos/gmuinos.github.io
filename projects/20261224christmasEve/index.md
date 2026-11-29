@@ -10,7 +10,7 @@ Chablis
 
 Spezzatino di manzo
 Polenta
-Chianti (Carmignano?)
+Carmignano
 
 Chocolate panna cota
 Moscato d'Asti
