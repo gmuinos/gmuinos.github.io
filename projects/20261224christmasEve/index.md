@@ -2,11 +2,10 @@
 
 Glühwein
 
-Cheese and charcuterie
-One white and one red
+Generic red and white in the middle
 
-Pizza 
-Chianti
+Cheese and charcuterie
+Riesling and 
 
 Potato omelette
 Oaky wine
@@ -14,6 +13,9 @@ Oaky wine
 Brasato al Barolo
 Fondant potapoes
 Barolo
+
+Dessert
+Moscato d'Asti
 
 ---
 
@@ -34,4 +36,11 @@ Thick white
 
 Papas arrugadas con mojo
 Fresh wine
+
+Brachetto d'Asti
+
+Pizza
+Chianti
+
+> Warm up the plates as well
 
