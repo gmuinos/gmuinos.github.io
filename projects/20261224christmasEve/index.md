@@ -2,10 +2,8 @@
 
 Glühwein
 
-Generic red and white in the middle
-
 Cheese and charcuterie
-Riesling and pinot noir (Elena Walch?)
+Riesling and pinot noir (Elena Walch?) or Canarian red
 
 Potato omelette
 Oaky chardonnay
@@ -13,11 +11,16 @@ Oaky chardonnay
 Brasato al Barolo
 Fondant potatoes
 Barolo
+or
+Peposo
+Mashed potatoes
+Chianti (Carmignano?)
 
 Chocolate panna cota
 Moscato d'Asti
 
 ---
+Generic red and white in the middle
 
 Gran Reserva Rioja
 
@@ -29,7 +32,7 @@ Bread
 
 Caprese salad
 
-Vermouth 
+Vermouth
 
 Poached fish
 Thick white
