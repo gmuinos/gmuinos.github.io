@@ -3,10 +3,10 @@
 Glühwein
 
 Cheese and charcuterie
-Riesling and pinot noir (Elena Walch?) or Canarian red
+Riesling and Canarian red
 
 Potato omelette
-Oaky chardonnay
+Chablis
 
 Brasato al Barolo
 Fondant potatoes
@@ -44,6 +44,8 @@ Brachetto d'Asti
 
 Pizza
 Chianti
+
+Pinot noir (Elena Walch?)
 
 > Warm up the plates as well
 
