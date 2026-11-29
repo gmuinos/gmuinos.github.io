@@ -5,16 +5,16 @@ Glühwein
 Generic red and white in the middle
 
 Cheese and charcuterie
-Riesling and 
+Riesling and pinot noir (Elena Walch?)
 
 Potato omelette
-Oaky wine
+Oaky chardonnay
 
 Brasato al Barolo
-Fondant potapoes
+Fondant potatoes
 Barolo
 
-Dessert
+Chocolate panna cota
 Moscato d'Asti
 
 ---
