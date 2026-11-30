@@ -9,7 +9,8 @@
 ## Starters
 - Cheese and charcuterie
 - Homemade bread
-  - Riesling and Canarian red|
+  - Riesling
+  - Listán negro
 
 ## Fish course but it's omelete
 - Potato omelette
@@ -17,7 +18,7 @@
   - Chablis
 
 ## Cleanser
-> ?
+- Lemon sorbet
 
 ## Main
 - Spezzatino di manzo
