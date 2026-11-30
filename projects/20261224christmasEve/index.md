@@ -1,19 +1,12 @@
 # Christmas Eve
 
-Glühwein
-
-Cheese and charcuterie
-Riesling and Canarian red
-
-Potato omelette
-Chablis
-
-Spezzatino di manzo
-Polenta
-Carmignano
-
-Chocolate panna cota
-Moscato d'Asti
+||||
+|-|-|-|
+|||Glühwein|
+|Cheese and charcuterie|Homemade bread|Riesling and Canarian red|
+|Potato omelette|Homemade bread|Chablis|
+|Spezzatino di manzo|Polenta|Carmignano|
+|?|?|Moscato d'Asti|
 
 ---
 Generic red and white in the middle
