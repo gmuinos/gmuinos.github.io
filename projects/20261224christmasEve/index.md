@@ -1,12 +1,32 @@
 # Christmas Eve
 
-||||
-|-|-|-|
-|||Glühwein|
-|Cheese and charcuterie|Homemade bread|Riesling and Canarian red|
-|Potato omelette|Homemade bread|Chablis|
-|Spezzatino di manzo|Polenta|Carmignano|
-|?|?|Moscato d'Asti|
+## Entrance
+> Options
+>> Glühwein
+>> 
+>> Vermouth
+
+## Starters
+- Cheese and charcuterie
+- Homemade bread
+  - Riesling and Canarian red|
+
+## Fish course but it's omelete
+- Potato omelette
+- Homemade bread
+  - Chablis
+
+## Cleanser
+> ?
+
+## Main
+- Spezzatino di manzo
+- Polenta
+  - Carmignano
+
+## Dessert
+> ?
+  - Moscato d'Asti
 
 ---
 Generic red and white in the middle
