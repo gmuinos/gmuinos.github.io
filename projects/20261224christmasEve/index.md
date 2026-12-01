@@ -1,7 +1,7 @@
 # Christmas Eve
 
 ## Entrance
-Glühwein
+- Glühwein
 
 ## Starters
 - Cheese and charcuterie
@@ -9,8 +9,8 @@ Glühwein
   - Riesling
   - Listán negro
 
-## Fish course but it's omelete
-- Potato omelette
+## Fish course but it's an omelet
+- Potato omelet 
 - Homemade bread
   - Chablis
 
