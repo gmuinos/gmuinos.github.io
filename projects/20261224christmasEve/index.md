@@ -23,7 +23,7 @@ Glühwein
   - Carmignano
 
 ## Dessert
-- Pandoro
+- Pandoro with chocolate
   - Moscato d'Asti
 
 ---
