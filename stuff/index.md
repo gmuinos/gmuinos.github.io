@@ -27,6 +27,7 @@
 - [Meatballs](https://www.seriouseats.com/italian-american-beef-pork-meatballs-red-tomato-sauce-recipe)
 - [Pandoro](https://www.daringgourmet.com/pandoro-recipe/)
 - [15-Minute Veal Stock](https://chrisyoungcooks.com/15-minute-veal-stock/)
+- [Deep-fry herbs](https://www.youtube.com/shorts/uHNkTNz8vwE?feature=share)
 
 ## Tips
 - Use the black round thing for the chopping
