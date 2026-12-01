@@ -1,10 +1,7 @@
 # Christmas Eve
 
 ## Entrance
-> Options
->> Glühwein
->> 
->> Vermouth
+Glühwein
 
 ## Starters
 - Cheese and charcuterie
@@ -26,7 +23,7 @@
   - Carmignano
 
 ## Dessert
-> ?
+> Pandoro
   - Moscato d'Asti
 
 ---
@@ -60,4 +57,6 @@ Pinot noir (Elena Walch?)
 Homemade bread, maybe two different ones?
 
 > Warm up the plates as well
+
+Vermouth
 
