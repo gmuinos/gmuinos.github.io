@@ -47,7 +47,7 @@ Thick white
 Papas arrugadas con mojo
 Fresh wine
 
-Brachetto d'Asti
+Brachetto d'Acqui
 
 Pizza
 Chianti
@@ -57,6 +57,4 @@ Pinot noir (Elena Walch?)
 Homemade bread, maybe two different ones?
 
 > Warm up the plates as well
-
-Vermouth
 
