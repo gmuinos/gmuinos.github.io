@@ -15,7 +15,7 @@
   - Chablis
 
 ## Cleanser
-- Lemon sorbet
+- Lemon or blueberry sorbet
 
 ## Main
 - Spezzatino di manzo
