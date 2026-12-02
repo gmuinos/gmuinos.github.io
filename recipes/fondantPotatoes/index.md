@@ -1,7 +1,7 @@
 # Fondant Potatotes
 
 ## Ingredients
-- Potatoes
+- Waxy potatoes
 - Beef stock
 - Butter
 - Neutral oil
@@ -22,7 +22,7 @@
 - Add garlic
 - Add stock
 - Add thyme
-- When it is boiling, place a heat resistant lid and place in the oven for 20 minutes
+- When it is boiling, place in the oven for 20 minutes
 - Flip them and check the doneness
 - Wait a few minutes and repeat. They should take around 35 minutes.
 - When the potatoes are done, take them out of the oven, plate the potatoes.
