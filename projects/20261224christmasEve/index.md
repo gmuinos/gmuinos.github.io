@@ -18,7 +18,7 @@
 - Lemon or blueberry sorbet
 
 ## Main
-- Spezzatino di manzo
+- Spezzatino di manzo/Beef bourguignon
 - Polenta
   - Carmignano
 
