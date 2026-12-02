@@ -12,13 +12,15 @@
 
 ## Steps
 - Cut each potato into two flat sides to create a flat shape of around two and a half centimeters high
+- Round the edges of each side of each potato
 - Warm up a skillet that can go into an oven into medium to medium-high heat with some neutral oil
 - Add the potatoes
 - Preheat the oven to 180 degrees
 - Flip them occasionally until each has two brown sides
 - Chop onion
 - Chop garlic
-- When potatoes are fully browned, add onion
+- When potatoes are fully browned, add butter
+- Add onion
 - Add garlic
 - Add stock
 - Add thyme
