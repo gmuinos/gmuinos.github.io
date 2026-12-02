@@ -8,6 +8,7 @@
 |Rotenberg|Hermannsberg|Nahe|Riesling|2020|✅|✅|✅|✅|✅|
 |Rosenberg|Jakob Schneider|Nahe|Riesling|2024|✅|✅|✅|✅|✅|
 |Barbaresco|Ugo Lequio|Barbaresco|Nebbiolo|2014|✅|✅|✅|✅|✅|
+|Gattinara|Nervi Conterno|Gattinara|Nebbiolo|2017|✅|✅|✅|✅|✅|
 |San Sebastiano allo Zoppo|Tenute Sella|Piedmont|Nebbiolo, vespolina|2006|❄️|✅|✅|✅|✅|
 |Pauillac|Haut-Bages Monpelou|Pauillac|<details>Cabernet sauvignon, merlot, cabernet franc</details>|2016|❄️|✅|✅|✅|✅|
 |Barolo Ravera|Caliero|Barolo|Nebbiolo|2017|❄️|✅|✅|✅|✅|
