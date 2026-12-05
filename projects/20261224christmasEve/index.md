@@ -15,8 +15,11 @@ Fuet, Groningen sauseage, truffle sauseage, prosciutto
 Grapes, figs, some jam or fun honey, aromatic olive oil, scrocchi
 
 #### Wine
-  - Riesling
-  - 7 Fuentes, Suertes del Marqués, Listán negro and tintilla, 2021, La Orotava, Tenerife, Spain
+|Name|Winery|Grapes|Year|Appelation|Country|
+|-|-|-|-|-|-|
+|||Riesling||||
+|7 Fuentes|Suertes del Marqués|Listán negro and tintilla|2021|La Orotava|Spain|
+
 
 ## Fish course but it's an omelet
 
@@ -34,8 +37,10 @@ Chablis
 ## Main
 - Spezzatino di manzo/Beef bourguignon
 - Polenta
-- Wine:
-  - Grumarello Carmignano Riserva; Tenuta di Artimino; sangiovese, cabernet sauvignon, and cabernet franc; 2019; Carmignano; Italy  
+
+|Name|Winery|Grapes|Year|Appelation|Country|
+|-|-|-|-|-|-|
+|Grumarello Carmignano Riserva|Tenuta di Artimino|Sangiovese, cabernet sauvignon, and cabernet franc|2019|Carmignano|Italy|  
 
 ## Dessert
 - Pandoro with chocolate
