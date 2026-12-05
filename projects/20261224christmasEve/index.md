@@ -4,10 +4,21 @@
 - Glühwein
 
 ## Starters
-- Cheese and charcuterie
+- Cheese:
+  - Triple cream
+  - Goat
+  - Comté
+  - Washed-rind
+  - Kaaskop aged
+- Charcuterie
+  - Groningen sauseage
+  - Fuet
+  - Truffle sauseage
+  - Prosciutto 
 - Scrocchi
+- Wine
   - Riesling
-  - Listán negro
+  - 7 Fuentes, Suertes del Marqués, Listán negro and tintilla, 2021, La Orotava, Tenerife, Spain
 
 ## Fish course but it's an omelet
 - Potato omelet 
