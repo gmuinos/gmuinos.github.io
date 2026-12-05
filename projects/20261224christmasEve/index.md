@@ -15,7 +15,7 @@
   - Fuet
   - Truffle sauseage
   - Prosciutto
-- Grapes, figs, small fruit jam things, aromatic olive oil
+- Grapes, figs, some jam or fun honey, aromatic olive oil
 - Scrocchi
 - Wine
   - Riesling
@@ -32,7 +32,8 @@
 ## Main
 - Spezzatino di manzo/Beef bourguignon
 - Polenta
-  - Carmignano
+- Wine:
+  - Grumarello Carmignano Riserva; Tenuta di Artimino; sangiovese, cabernet sauvignon, and cabernet franc; 2019; Carmignano; Italy  
 
 ## Dessert
 - Pandoro with chocolate
