@@ -17,7 +17,7 @@ Grapes, figs, some jam or fun honey, aromatic olive oil, scrocchi
 #### Wine
 |Name|Winery|Grapes|Year|Appelation|Country|
 |-|-|-|-|-|-|
-|||Riesling||||
+|||Riesling|||
 |7 Fuentes|Suertes del Marqués|Listán negro and tintilla|2021|La Orotava|Spain|
 
 
