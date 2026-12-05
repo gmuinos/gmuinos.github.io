@@ -18,7 +18,7 @@ Grapes, figs, some jam or fun honey, aromatic olive oil, scrocchi
 
 |Name|Winery|Grapes|Year|Appelation|Country|
 |-|-|-|-|-|-|
-|a|b|Riesling|d|e|f|
+|||Riesling||||
 |7 Fuentes|Suertes del Marqués|Listán negro and tintilla|2021|La Orotava|Spain|
 
 
@@ -42,8 +42,6 @@ Chablis
 |Name|Winery|Grapes|Year|Appelation|Country|
 |-|-|-|-|-|-|
 |Grumarello Carmignano Riserva|Tenuta di Artimino|Sangiovese, cabernet sauvignon, and cabernet franc|2019|Carmignano|Italy|
-|a|b|Riesling|d|e|f|
-|7 Fuentes|Suertes del Marqués|Listán negro and tintilla|2021|La Orotava|Spain|
 
 ## Dessert
 - Pandoro with chocolate
