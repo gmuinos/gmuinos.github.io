@@ -47,6 +47,7 @@ Chablis
 - Pandoro with chocolate
 
 #### Wine
+
 |Name|Winery|Grapes|Year|Appelation|Country|
 |-|-|-|-|-|-|
 |Moscato d'Asti|Araldica|Moscato|2025|Moscato d'Asti|Italy|
