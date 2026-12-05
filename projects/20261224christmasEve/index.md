@@ -1,30 +1,32 @@
 # Christmas Eve
 
 ## Entrance
-- Glühwein
+Glühwein
 
 ## Starters
-- Cheese:
-  - Triple cream
-  - Goat
-  - Comté
-  - Washed-rind
-  - Kaaskop aged
-- Charcuterie
-  - Groningen sauseage
-  - Fuet
-  - Truffle sauseage
-  - Prosciutto
-- Grapes, figs, some jam or fun honey, aromatic olive oil
-- Scrocchi
-- Wine
+
+### Cheese
+Triple cream, goat cheese, Comté, washed-rind, Kaaskop aged
+
+### Charcuterie
+Fuet, Groningen sauseage, truffle sauseage, prosciutto
+
+### More stuff
+Grapes, figs, some jam or fun honey, aromatic olive oil, scrocchi
+
+#### Wine
   - Riesling
   - 7 Fuentes, Suertes del Marqués, Listán negro and tintilla, 2021, La Orotava, Tenerife, Spain
 
 ## Fish course but it's an omelet
-- Potato omelet 
-- Homemade bread
-  - Chablis
+
+### Potato omelet
+Lotta potatoes, eggs, onions, olive oil, salt.
+
+### Homemade bread
+
+#### Wine
+Chablis
 
 ## Cleanser
 - Lemon or blueberry sorbet
