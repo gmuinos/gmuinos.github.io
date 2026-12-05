@@ -15,6 +15,7 @@ Fuet, Groningen sauseage, truffle sauseage, prosciutto
 Grapes, figs, some jam or fun honey, aromatic olive oil, scrocchi
 
 #### Wine
+
 |Name|Winery|Grapes|Year|Appelation|Country|
 |-|-|-|-|-|-|
 |a|b|Riesling|d|e|f|
@@ -40,7 +41,9 @@ Chablis
 
 |Name|Winery|Grapes|Year|Appelation|Country|
 |-|-|-|-|-|-|
-|Grumarello Carmignano Riserva|Tenuta di Artimino|Sangiovese, cabernet sauvignon, and cabernet franc|2019|Carmignano|Italy|  
+|Grumarello Carmignano Riserva|Tenuta di Artimino|Sangiovese, cabernet sauvignon, and cabernet franc|2019|Carmignano|Italy|
+|a|b|Riesling|d|e|f|
+|7 Fuentes|Suertes del Marqués|Listán negro and tintilla|2021|La Orotava|Spain|
 
 ## Dessert
 - Pandoro with chocolate
