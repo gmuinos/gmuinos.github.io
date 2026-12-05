@@ -14,7 +14,8 @@
   - Groningen sauseage
   - Fuet
   - Truffle sauseage
-  - Prosciutto 
+  - Prosciutto
+- Grapes, figs, small fruit jam things, aromatic olive oil
 - Scrocchi
 - Wine
   - Riesling
