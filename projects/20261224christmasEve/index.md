@@ -45,7 +45,11 @@ Chablis
 
 ## Dessert
 - Pandoro with chocolate
-  - Moscato d'Asti
+
+#### Wine
+|Name|Winery|Grapes|Year|Appelation|Country|
+|-|-|-|-|-|-|
+|Moscato d'Asti|Araldica|Moscato|2025|Moscato d'Asti|Italy|
 
 ---
 Generic red and white in the middle
