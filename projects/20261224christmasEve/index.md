@@ -40,7 +40,7 @@ Polenta
 
 
 ## Dessert
-- Pandoro with chocolate
+Pandoro with chocolate
 
 #### Wine
 - Moscato, 2025, Moscato d'Asti, Italy
