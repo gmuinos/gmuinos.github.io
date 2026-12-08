@@ -16,11 +16,7 @@ Grapes, figs, some jam or fun honey, aromatic olive oil, scrocchi
 
 #### Wine
 
-|Name|Winery|Grapes|Year|Appelation|Country|
-|-|-|-|-|-|-|
-|||Riesling||||
-|7 Fuentes|Suertes del Marqués|Listán negro and tintilla|2021|La Orotava|Spain|
-
+- Listán negro and tintilla, 2021, La Orotava, Spain
 
 ## Fish course but it's an omelet
 
@@ -33,24 +29,21 @@ Lotta potatoes, eggs, onions, olive oil, salt.
 Chablis
 
 ## Cleanser
-- Lemon or blueberry sorbet
+Lemon or blueberry sorbet
 
 ## Main
-- Spezzatino di manzo/Beef bourguignon
-- Polenta
+Spezzatino di manzo/Beef bourguignon
+Polenta
 
-|Name|Winery|Grapes|Year|Appelation|Country|
-|-|-|-|-|-|-|
-|Grumarello Carmignano Riserva|Tenuta di Artimino|Sangiovese<sup>+</sup>|2019|Carmignano|Italy|
+#### Wine
+- Sangiovese<sup>+</sup>, 2019, Carmignano, Italy
+
 
 ## Dessert
 - Pandoro with chocolate
 
 #### Wine
-
-|Name|Winery|Grapes|Year|Appelation|Country|
-|-|-|-|-|-|-|
-|Moscato d'Asti|Araldica|Moscato|2025|Moscato d'Asti|Italy|
+- Moscato, 2025, Moscato d'Asti, Italy
 
 ---
 Generic red and white in the middle
@@ -77,6 +70,19 @@ Brachetto d'Acqui
 
 Pizza
 Chianti
+
+|Name|Winery|Grapes|Year|Appelation|Country|
+|-|-|-|-|-|-|
+|||Riesling||||
+|7 Fuentes|Suertes del Marqués|Listán negro and tintilla|2021|La Orotava|Spain|
+
+|Name|Winery|Grapes|Year|Appelation|Country|
+|-|-|-|-|-|-|
+|Grumarello Carmignano Riserva|Tenuta di Artimino|Sangiovese<sup>+</sup>|2019|Carmignano|Italy|
+
+|Name|Winery|Grapes|Year|Appelation|Country|
+|-|-|-|-|-|-|
+|Moscato d'Asti|Araldica|
 
 Pinot noir (Elena Walch?)
 
