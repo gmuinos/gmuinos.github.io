@@ -5,28 +5,21 @@ Glühwein
 
 ## Starters
 
-### Cheese
-Triple cream, goat cheese, Comté, washed-rind, Kaaskop aged
+**Cheese:** Triple cream, goat cheese, Comté, washed-rind, Kaaskop aged
 
-### Charcuterie
-Fuet, Groningen sauseage, truffle sauseage, prosciutto
+**Charcuterie:** Fuet, Groningen sauseage, truffle sauseage, prosciutto
 
-### More stuff
-Grapes, figs, some jam or fun honey, aromatic olive oil, scrocchi
+**More stuff:** Grapes, figs, some jam or fun honey, aromatic olive oil, scrocchi
 
-#### Wine
-
+### Wine
 - Listán negro and tintilla, 2021, La Orotava, Spain
 
 ## Fish course but it's an omelet
-
-### Potato omelet
-Lotta potatoes, eggs, onions, olive oil, salt.
-
-### Homemade bread
+Potato omelet
+Homemade bread
 
 #### Wine
-Chablis
+- Chablis
 
 ## Cleanser
 Lemon or blueberry sorbet
@@ -37,7 +30,6 @@ Polenta
 
 #### Wine
 - Sangiovese<sup>+</sup>, 2019, Carmignano, Italy
-
 
 ## Dessert
 Pandoro with chocolate
