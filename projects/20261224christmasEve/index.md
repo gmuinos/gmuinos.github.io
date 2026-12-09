@@ -70,7 +70,7 @@ Chianti
 
 |Name|Winery|Grapes|Year|Appelation|Country|
 |-|-|-|-|-|-|
-|Grumarello Carmignano Riserva|Tenuta di Artimino|Sangiovese<sup>+</sup>|2019|Carmignano|Italy|
+|Grumarello Carmignano Riserva|Tenuta di Artimino|Sangiovese|2019|Carmignano|Italy|
 
 |Name|Winery|Grapes|Year|Appelation|Country|
 |-|-|-|-|-|-|
