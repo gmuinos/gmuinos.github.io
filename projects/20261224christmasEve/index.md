@@ -57,23 +57,23 @@ Fresh wine
 Pizza
 Chianti
 
+Pinot noir (Elena Walch?)
+
+Brachetto d'Acqui
+
+> Warm up the plates as well
+
+```
 |Name|Winery|Grapes|Year|Appelation|Country|
 |-|-|-|-|-|-|
 |||Riesling||||
 |7 Fuentes|Suertes del Marqués|Listán negro and tintilla|2021|La Orotava|Spain|
 
-Pinot noir (Elena Walch?)
-
 |Name|Winery|Grapes|Year|Appelation|Country|
 |-|-|-|-|-|-|
 |Grumarello Carmignano Riserva|Tenuta di Artimino|Sangiovese|2019|Carmignano|Italy|
 
-Brachetto d'Acqui
-
 |Name|Winery|Grapes|Year|Appelation|Country|
 |-|-|-|-|-|-|
 |Moscato d'Asti|Araldica|
-
-> Warm up the plates as well
-
-
+```
