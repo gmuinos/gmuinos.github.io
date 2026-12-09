@@ -40,13 +40,9 @@ Pandoro with chocolate
 ---
 Generic red and white in the middle
 
-Gran Reserva Rioja
-
 Ravioli
 
 Cauliflower purée
-
-Bread
 
 Caprese salad
 
@@ -58,8 +54,6 @@ Thick white
 Papas arrugadas con mojo
 Fresh wine
 
-Brachetto d'Acqui
-
 Pizza
 Chianti
 
@@ -68,17 +62,17 @@ Chianti
 |||Riesling||||
 |7 Fuentes|Suertes del Marqués|Listán negro and tintilla|2021|La Orotava|Spain|
 
+Pinot noir (Elena Walch?)
+
 |Name|Winery|Grapes|Year|Appelation|Country|
 |-|-|-|-|-|-|
 |Grumarello Carmignano Riserva|Tenuta di Artimino|Sangiovese|2019|Carmignano|Italy|
 
+Brachetto d'Acqui
+
 |Name|Winery|Grapes|Year|Appelation|Country|
 |-|-|-|-|-|-|
 |Moscato d'Asti|Araldica|
-
-Pinot noir (Elena Walch?)
-
-Homemade bread, maybe two different ones?
 
 > Warm up the plates as well
 
