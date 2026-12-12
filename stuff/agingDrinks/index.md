@@ -17,6 +17,7 @@
 |Vinhas Velhas|Luis Pato|Bairrada|Baga|2017|❄️|❄️|✅|✅|✅|
 |Barolo|Prunotto|Barolo|Nebbiolo|2017|❄️|❄️|✅|✅|✅|
 |Barolo|San Silvestro|Barolo|Nebbiolo|2018|❄️|❄️|❄️|❄️|✅|
+|Almirez|Teso la Monja|Toro|Tinta de Toro|2024|❄️|❄️|❄️|❄️|✅|
 |5 Stelle Sfursat|Nino Negri|Sforzato di Valtellina|Nebbiolo|2017|❄️|❄️|❄️|❄️|❄️|
 
 
