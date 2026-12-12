@@ -17,7 +17,7 @@
 |Vinhas Velhas|Luis Pato|Bairrada|Baga|2017|❄️|❄️|✅|✅|✅|
 |Barolo|Prunotto|Barolo|Nebbiolo|2017|❄️|❄️|✅|✅|✅|
 |Barolo|San Silvestro|Barolo|Nebbiolo|2018|❄️|❄️|❄️|❄️|✅|
-|Almirez|Teso la Monja|Toro|Tinta de Toro|2024|❄️|❄️|❄️|❄️|✅|
+|Almirez (2)|Teso la Monja|Toro|Tinta de Toro|2024|❄️|❄️|❄️|❄️|✅|
 |5 Stelle Sfursat|Nino Negri|Sforzato di Valtellina|Nebbiolo|2017|❄️|❄️|❄️|❄️|❄️|
 
 
@@ -25,13 +25,13 @@
 
 |Beer|Brewery|Style|Notes|Year|*n*|2026|2027|2028|2029|2030|
 |---|---|---|---|---|---|---|---|---|---|---|
-|Old foghorn|Anchor|Barley wine||2021||✅|🔶|🔶|🔶|🔶|
-|À l'ancienne|Tilquin|Wild ale|Riesling|2021||✅|🔶|🔶|🔶|🔶|
-|Billiard|Frontaal|Stout|Oatmeal|2017||✅|✅|🔶|🔶|🔶|
+|Old foghorn|Anchor|Barley wine||2021|1|✅|🔶|🔶|🔶|🔶|
+|À l'ancienne|Tilquin|Wild ale|Riesling|2021|1|✅|🔶|🔶|🔶|🔶|
+|Billiard|Frontaal|Stout|Oatmeal|2017|1|✅|✅|🔶|🔶|🔶|
 |Rust|Nevel|Wild ale|Dry-hopped|2023|2|✅|✅|✅|🔶|🔶|
 |Sintel|Nevel|Bière de Garde|Roasted willow bark|2024|2|✅|✅|✅|✅|🔶|
 |Bast|Nevel|Wild ale|<details>Birch bark, pine tops, and blackthorn branches</details>|2024|3|✅|✅|✅|✅|🔶|
-|Billiard|Frontaal|Stout|Oatmeal|2021||✅|✅|✅|✅|✅|
+|Billiard|Frontaal|Stout|Oatmeal|2021|1|✅|✅|✅|✅|✅|
 
 # Already drunk
 
