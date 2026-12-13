@@ -1,4 +1,5 @@
 # Pandoro
+This recipe is based on [this](https://youtu.be/EsMd3fLhZF0) video.
 
 ## Ingredients
 
@@ -43,12 +44,7 @@
 
 ### Two days before: The second dough
 - Zest the lemons and oranges
-- Add to the first dough the following ingredients in the specific order and mix well after adding each ingredient:
-1. egg,
-2. salt,
-3. citrus zest,
-4. sugar, and
-5. vanilla paste.
+- Add to the first dough egg, salt, citrus zest, sugar, and vanilla paste. Mix until very homogeneous.
 - Add the flour and mix well.
 - Place it in the fridge
 - Take the butter, slice it, place it on parchment paper, cover it with the paper, and flatten it with the rolling pin. Place it back into the fridge.
