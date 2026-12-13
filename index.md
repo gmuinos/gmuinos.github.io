@@ -46,7 +46,8 @@
 - [Roux and Velouté](./recipes/roux/)
 - [Cauliflower Puree](./recipes/cauliflowerPuree/)
 
-# Snacks
+# Snacks and desserts
+- [Pandoro](./recipes/pandoro/)
 - [Popcorn](./recipes/popCorn/)
 
 # Drinks
