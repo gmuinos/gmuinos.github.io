@@ -21,20 +21,22 @@ The recipe is inspired by Giallo Zefferano from [this website](https://www.giall
 ## Instructions:
 
 ### The day before
-Brine the meat.
+Submerge the meat in the wine and keep it in the fridge.
 
 ### Cooking
+- Separate meat and wine, but keep the wine as well.
 - Brown the meat on every side. Set aside.
 - Chop the onions, celery, carrots, and garlic.
 - Brown the vegetables.
 - Make a spice bag and put the cloves and cinnamon in a tea filter bag.
 - Make a herb bag with rosemary and bay leaves.
-- Deglaze with red wine.
+- Deglaze with the separated red wine.
 - Add the meat and the spice and herb bags.
 - Bring to a boil and lower the flame.
 - Simmer for at least one hour.
 - Turn meat.
 - Wait at least 30 minutes more.
+- Turn the heat off but keep the meat for a while so it does not losses the juices.
 
 ### The sauce
 - Remove the meat.
