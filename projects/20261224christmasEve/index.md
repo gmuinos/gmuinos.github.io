@@ -12,6 +12,7 @@ Glühwein
 **More stuff:** Grapes, figs, some jam or fun honey, aromatic olive oil, scrocchi
 
 ### Wine
+- Riesling
 - Listán negro and tintilla, 2021, La Orotava, Spain
 
 ## Fish course but it's an omelet
@@ -23,6 +24,7 @@ Homemade bread
 
 ## Cleanser
 Lemon or blueberry sorbet
+<details>frozen berries, sugar, a bit of lemon, a bit of water. Blend. Back in the freezer. Mint</details>
 
 ## Main
 Spezzatino di manzo/Beef bourguignon
