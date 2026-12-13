@@ -15,11 +15,11 @@
  - 1 egg yolk 
 
 ### Second dough
-- 125g (4.4oz) strong white bread flour
-- 70g (2.45oz) sugar
-- 6g (0.21oz) salt
-- 10g (0.35oz) vanilla paste/syrup
-- 1 egg, around 50g (1.75oz)
+- 125g strong flour
+- 70g sugar
+- 6g salt
+- 10g vanilla paste/syrup
+- 1 egg
 - Zest of two lemons
 - Zest of two oranges
 
@@ -31,17 +31,17 @@
 
 ## Steps
 
-### x days before: The preferment
+### Four days before: The preferment
 - Mix the water, yeast, and flour of the preferment.
-- Cover and ferment for 1 hour or until tripled in volume.
+- Cover and ferment for a few hours or in the fridge the day before.
 
-### n days before: The first dough
+### Three days before: The first dough
 - Add the egg, egg yolk, sugar, and butter to the preferment.
 - Mix well.
 - Add the flour and mix well.
-- Cover and cold proof for at least 12 hours, but you can leave it in the fridge for up to 24 hours.
+- Place it in the fridge.
 
-### q days before: The second dough
+### Two days before: The second dough
 - Zest the lemons and oranges
 - Add to the first dough the following ingredients in the specific order and mix well after adding each ingredient:
 1. egg,
@@ -50,7 +50,7 @@
 4. sugar, and
 5. vanilla paste.
 - Add the flour and mix well.
-- Cover and cold proof for 12 – 24 hours.
+- Place it in the fridge
 - Take the butter, slice it, place it on parchment paper, cover it with the paper, and flatten it with the rolling pin. Place it back into the fridge.
 
 ### One day before: Lamination
@@ -70,7 +70,10 @@
 - While the dough is chilling prepare the mould. Rub the inside with butter making sure to cover the whole surface. Dust with flour and shake out the excess.
 - Flatten the dough using some flour to prevent it from sticking. Fold the edge over the middle going around in a circle until you have a nice tight ball.
 - Pick the dough ball up and shape the smooth side of it into a cone to fit the mould better.
-- Leave it to ferment at room temperature until it reaches the top of the mould, around 8 hours.
+- Place it in the fridge.
+
+### Final raising
+- Take it from the fridge around 8 hours before baking.
 
 ### Baking
 - Preheat oven to 160C with the fan on.
