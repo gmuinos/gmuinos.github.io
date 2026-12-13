@@ -40,8 +40,8 @@ Submerge the meat in the wine and keep it in the fridge.
 
 ### The sauce
 - Remove the meat.
-- Strain the liquid into a bowl for the sauce.
-- *Options for the sauce*
-  - Make a roux while the meat is being cooked and blend.
+- Strain the liquid into a sauce pan for the sauce.
+- Reduce
+- *Options:*
+  - Make a roux and add it to the reduction.
   - Add cornstarch or gelatin.
-  - Reduce until almost demi-glace.
