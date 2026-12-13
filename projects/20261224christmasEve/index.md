@@ -23,11 +23,11 @@ Homemade bread
 - Chablis
 
 ## Cleanser
-Lemon or blueberry sorbet
+Blueberry sorbet
 <details>frozen berries, sugar, a bit of lemon, a bit of water. Blend. Back in the freezer. Mint</details>
 
 ## Main
-Spezzatino di manzo/Beef bourguignon
+Spezzatino di manzo
 Polenta
 
 #### Wine
