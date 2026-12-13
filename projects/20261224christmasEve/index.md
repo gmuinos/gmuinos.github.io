@@ -20,7 +20,7 @@ Potato omelet
 Homemade bread
 
 #### Wine
-- Chablis
+- Balanced Portuguese white
 
 ## Cleanser
 Blueberry sorbet
