@@ -4,7 +4,45 @@
 Glühwein
 
 ## Starters
+Cheese, charcuterie
 
+### Wine
+- Riesling
+- Listán negro and tintilla, 2021, La Orotava, Spain
+
+## Fish course but it's an omelet
+Potato omelet
+
+Homemade bread
+
+#### Wine
+- Balanced Portuguese white
+
+## Cleanser
+Blueberry sorbet
+<details>frozen berries, sugar, a bit of lemon, a bit of water. Blend. Back in the freezer. Mint</details>
+
+## Main
+Spezzatino di manzo
+
+Polenta
+
+#### Wine
+- Sangiovese<sup>+</sup>, 2019, Carmignano, Italy
+
+## Dessert
+Pandoro with chocolate
+
+#### Wine
+- Moscato, 2025, Moscato d'Asti, Italy
+
+
+# In Detail
+
+## Entrance
+Glühwein
+
+## Starters
 **Cheese:** Triple cream, goat cheese, Comté, washed-rind, Kaaskop aged
 
 **Charcuterie:** Fuet, Groningen sauseage, truffle sauseage, prosciutto
@@ -17,6 +55,7 @@ Glühwein
 
 ## Fish course but it's an omelet
 Potato omelet
+
 Homemade bread
 
 #### Wine
@@ -28,6 +67,7 @@ Blueberry sorbet
 
 ## Main
 Spezzatino di manzo
+
 Polenta
 
 #### Wine
@@ -40,9 +80,8 @@ Pandoro with chocolate
 - Moscato, 2025, Moscato d'Asti, Italy
 
 ---
-Generic red and white in the middle
-
-Ravioli
+> Warm up the plates as well
+> Generic red and white in the middle
 
 Cauliflower purée
 
@@ -51,19 +90,25 @@ Caprese salad
 Vermouth
 
 Poached fish
-Thick white
 
 Papas arrugadas con mojo
-Fresh wine
 
-Pizza
-Chianti
-
-Pinot noir (Elena Walch?)
+Pizza + Chianti
 
 Brachetto d'Acqui
 
-> Warm up the plates as well
+### Day before:
+- stew
+- sorbet
+- polenta
+### On the day:
+#### Oven
+- pandoro
+- bread
+#### Stove
+- gluewein
+#### Outside
+- tortilla
 
 ```Tables
 |Name|Winery|Grapes|Year|Appelation|Country|
