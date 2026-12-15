@@ -1,7 +1,5 @@
 # Christmas Eve
 
-[In Detail](#in-detail)
-
 ## Entrance
 Glühwein
 
@@ -14,10 +12,8 @@ Glühwein
 ## Fish course but it's an omelet
 Potato omelet with homemade bread
 
-Encruzado, *Portugal*
-
 <details>
-<summary>Encruzado</summary>
+<summary>Encruzado, *Portugal*</summary>
 Encruzado Reserva, Cabriz, Encruzado, 2025, Dão, *Portugal*</details>
 
 ## Cleanser
@@ -35,8 +31,6 @@ Pandoro with chocolate
 
 
 # In Detail
-
-[Christmas Eve](#christmas-eve)
 
 ## Entrance
 Glühwein
