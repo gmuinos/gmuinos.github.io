@@ -6,14 +6,20 @@ Glühwein
 ## Starters
 <abbr title="Triple cream, goat cheese, Comté, washed-rind, and Kaaskop aged">Cheese</abbr> and <abbr title="Fuet, Groningen sausage, truffle sausage, and prosciutto">chacuterie</abbr> board
 
-- Riesling, *Germany*
-- Listán negro, *Tenerife*
+<details>
+<summary>Riesling, Germany</summary>
+EY mal 1, Pfeffingen, Riesling, 2025, Pfalz, Germany
+</details>
+<details>
+<summary>Listán negro, Tenerife</summary>
+7 Fuentes, Suertes del Marqués, Listán negro and tintilla, 2021, La Orotava, Tenerife
+</details>
 
 ## Fish course but it's an omelet
 Potato omelet with homemade bread
 
 <details>
-<summary>Encruzado, *Portugal*</summary>
+<summary>Encruzado, Portugal</summary>
 Encruzado Reserva, Cabriz, Encruzado, 2025, Dão, *Portugal*</details>
 
 ## Cleanser
