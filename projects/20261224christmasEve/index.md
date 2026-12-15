@@ -4,23 +4,23 @@
 Glühwein
 
 ## Starters
-Cheese, charcuterie
+Cheese and charcuterie board
 
-### Wine
-- Riesling
-- Listán negro and tintilla, 2021, La Orotava, Spain
+**Wine**
+
+Riesling
+
+Listán negro and tintilla, 2021, La Orotava, Spain
 
 ## Fish course but it's an omelet
-Potato omelet
+Potato omelet with homemade bread
 
-Homemade bread
-
-#### Wine
-- Balanced Portuguese white
+**Wine**
+Balanced Portuguese white
 
 ## Cleanser
 Blueberry sorbet
-<details>frozen berries, sugar, a bit of lemon, a bit of water. Blend. Back in the freezer. Mint</details>
+
 
 ## Main
 Spezzatino di manzo
@@ -96,6 +96,8 @@ Papas arrugadas con mojo
 Pizza + Chianti
 
 Brachetto d'Acqui
+
+Sorbet: <details>frozen berries, sugar, a bit of lemon, a bit of water. Blend. Back in the freezer. Mint</details>
 
 ### Day before:
 - stew
