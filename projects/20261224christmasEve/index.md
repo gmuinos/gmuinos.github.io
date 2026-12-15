@@ -10,7 +10,8 @@
 ## Starters
 <abbr title="Triple cream, goat cheese, Comté, washed-rind, and Kaaskop aged">Cheese</abbr> and <abbr title="Fuet, Groningen sausage, truffle sausage, and prosciutto">chacuterie</abbr> board
 
-Riesling, *Germany*, and Listán negro, *Tenerife*
+Riesling, *Germany*
+Listán negro, *Tenerife*
 
 ## Fish course but it's an omelet
 Potato omelet with homemade bread
