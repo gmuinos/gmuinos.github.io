@@ -14,7 +14,8 @@ Glühwein
 ## Fish course but it's an omelet
 Potato omelet with homemade bread
 
-- Encruzado Reserva, Cabriz, Encruzado, 2025, Dão, *Portugal*
+Encruzado, *Portugal*
+<details>Encruzado Reserva, Cabriz, Encruzado, 2025, Dão, *Portugal*</details>
 
 ## Cleanser
 Blueberry sorbet
