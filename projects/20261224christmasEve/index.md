@@ -101,12 +101,16 @@ Brachetto d'Acqui
 - stew
 - sorbet
 - polenta
+
 ### On the day:
+
 #### Oven
 - pandoro
 - bread
+
 #### Stove
 - gluewein
+
 #### Outside
 - tortilla
 
