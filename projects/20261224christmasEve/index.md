@@ -10,31 +10,26 @@
 ## Starters
 <abbr title="Triple cream, goat cheese, Comté, washed-rind, and Kaaskop aged">Cheese</abbr> and <abbr title="Fuet, Groningen sausage, truffle sausage, and prosciutto">chacuterie</abbr> board
 
-Riesling, *Germany*
-
-Listán negro, *Tenerife*
+- Riesling, *Germany*
+- Listán negro, *Tenerife*
 
 ## Fish course but it's an omelet
 Potato omelet with homemade bread
 
-Balanced white, *Portugal*
+- Balanced white, *Portugal*
 
 ## Cleanser
 Blueberry sorbet
 
 ## Main
-Spezzatino di manzo
+Spezzatino di manzo with polenta
 
-Polenta
-
-#### Wine
-- Sangiovese<sup>+</sup>, 2019, Carmignano, Italy
+- Sangiovese, *Italy*
 
 ## Dessert
 Pandoro with chocolate
 
-#### Wine
-- Moscato, 2025, Moscato d'Asti, Italy
+- Moscato, *Italy*
 
 
 # In Detail
