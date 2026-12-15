@@ -3,9 +3,7 @@
 [In Detail](#in-detail)
 
 ## Entrance
-<div class="popup" onclick="myFunction()">Glühwein!
-  <span class="popuptext" id="myPopup">Explanation of the ingredients</span>
-</div>
+Glühwein
 
 ## Starters
 <abbr title="Triple cream, goat cheese, Comté, washed-rind, and Kaaskop aged">Cheese</abbr> and <abbr title="Fuet, Groningen sausage, truffle sausage, and prosciutto">chacuterie</abbr> board
