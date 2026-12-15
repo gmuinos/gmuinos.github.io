@@ -3,7 +3,9 @@
 [In Detail](#in-detail)
 
 ## Entrance
-Glühwein
+<div class="popup" onclick="myFunction()">Glühwein!
+  <span class="popuptext" id="myPopup">Explanation of the ingredients</span>
+</div>
 
 ## Starters
 Cheese and charcuterie board
