@@ -15,7 +15,10 @@ Glühwein
 Potato omelet with homemade bread
 
 Encruzado, *Portugal*
-<details>Encruzado Reserva, Cabriz, Encruzado, 2025, Dão, *Portugal*</details>
+
+<details open>
+<summary>Encruzado</summary>
+Encruzado Reserva, Cabriz, Encruzado, 2025, Dão, *Portugal*</details>
 
 ## Cleanser
 Blueberry sorbet
