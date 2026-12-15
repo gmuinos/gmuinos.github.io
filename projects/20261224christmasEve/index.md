@@ -1,5 +1,7 @@
 # Christmas Eve
 
+[In Detail](#in-detail)
+
 ## Entrance
 Glühwein
 
