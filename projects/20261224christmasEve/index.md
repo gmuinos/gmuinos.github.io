@@ -16,7 +16,7 @@ Potato omelet with homemade bread
 
 Encruzado, *Portugal*
 
-<details open>
+<details>
 <summary>Encruzado</summary>
 Encruzado Reserva, Cabriz, Encruzado, 2025, Dão, *Portugal*</details>
 
