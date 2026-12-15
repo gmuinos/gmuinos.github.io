@@ -8,11 +8,7 @@ Glühwein
 ## Starters
 Cheese and charcuterie board
 
-**Wine**
-
-Riesling
-
-Listán negro and tintilla, 2021, La Orotava, Spain
+Riesling, *Germany*, and Listán negro, *Tenerife*
 
 ## Fish course but it's an omelet
 Potato omelet with homemade bread
@@ -40,6 +36,8 @@ Pandoro with chocolate
 
 
 # In Detail
+
+[Christmas Eve](#christmas-eve)
 
 ## Entrance
 Glühwein
