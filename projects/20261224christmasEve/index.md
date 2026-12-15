@@ -16,7 +16,7 @@
 ## Fish course but it's an omelet
 Potato omelet with homemade bread
 
-- Balanced white, *Portugal*
+- Encruzado Reserva, Cabriz, Encruzado, 2025, Dão, *Portugal*
 
 ## Cleanser
 Blueberry sorbet
