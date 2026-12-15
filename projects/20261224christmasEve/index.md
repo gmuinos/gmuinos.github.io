@@ -8,7 +8,7 @@
 </div>
 
 ## Starters
-Cheese and charcuterie <abbr title="discription">Text</abbr>
+<abbr title="Triple cream, goat cheese, Comté, washed-rind, and Kaaskop aged">Cheese</abbr> and <abbr title="Fuet, Groningen sausage, truffle sausage, and prosciutto">chacuterie</abbr> board
 
 Riesling, *Germany*, and Listán negro, *Tenerife*
 
