@@ -2,31 +2,31 @@
 
 ## pdf in Overleaf
 
-### 20th
-Pandoro preferment
+## 20th
+- Pandoro preferment
 
-### 21st
-Pandoro: the first dough
+## 21st
+- Pandoro: the first dough
 
-### 22nd
+## 22nd
 - Pandoro: The second dough
 - Bread preferment
 
-### 23rd
+## 23rd
 - Pandoro: Lamination
 - Stew
 - Sorbet
 - Polenta
 - Bread
 
-### Morning of 24th
+## Morning of 24th
 - Pandoro
 - Bread
 - Sauce of the stew
 - Tortilla
 - Glühwein
 
-### Stuff to do
+## Stuff to do
 - Fit blanket
 - Clean everything
 - Wash warm clothes
