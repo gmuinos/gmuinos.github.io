@@ -12,12 +12,16 @@ frozen berries, sugar, a bit of lemon, a bit of water. Blend. Back in the freeze
 - stew
 - sorbet
 - polenta
+
 ### On the day:
+
 #### Oven
 - pandoro
 - bread
+
 #### Stove
 - gluewein
+
 #### Outside
 - tortilla
 
