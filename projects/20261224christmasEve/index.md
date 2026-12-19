@@ -18,6 +18,7 @@
 - Sorbet
 - Polenta
 - Bread
+- Pizza dough
 
 ## Morning of 24th
 - Pandoro
@@ -25,12 +26,6 @@
 - Sauce of the stew
 - Tortilla
 - Glühwein
-
-## Stuff to do
-- Fit blanket
-- Clean everything
-- Wash warm clothes
-
 
 Sorbet: frozen berries, sugar, a bit of lemon, a bit of water. Blend. Back in the freezer. Mint
 
