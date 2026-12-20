@@ -6,6 +6,10 @@
 - Pandoro preferment
 
 ## 21st
+- Kaaskop:
+  - Cheese: Triple cream, goat, washed-rind, and aged
+  - Charcuterie: Truffle sausage
+  - Chocolate
 - Pandoro: the first dough
 
 ## 22nd
