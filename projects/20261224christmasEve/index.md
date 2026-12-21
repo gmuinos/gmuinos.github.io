@@ -7,7 +7,7 @@
 
 ## 21st
 - Kaaskop:
-  - Cheese: Triple cream, goat, washed-rind, and aged
+  - Cheese: Triple cream, washed-rind, and aged
   - Charcuterie: Truffle sausage
   - Chocolate
 - Pandoro: the first dough
