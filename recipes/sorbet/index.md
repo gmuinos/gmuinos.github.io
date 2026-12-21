@@ -26,3 +26,5 @@
 - Place it in the freezer until quite firm (three or four hours)
 - Place it in the blender and blend until smooth
 - Place back in the freezer
+
+> Maybe repeat the blending again?
