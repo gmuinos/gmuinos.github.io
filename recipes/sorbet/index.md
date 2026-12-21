@@ -12,12 +12,12 @@
 
 ## Steps
 
-## Simple syrup (hours or days in advance)
+### Simple syrup (hours or days in advance)
 - Place water and sugar in a pot
 - Heat it until all sugar is disolved
 - Let is cool down and store in the fridge
 
-## The sorbet
+### The sorbet
 - Blend the fruit until smooth
 - Pass it through a sieve onto a freezer-compatible flat open tray
 - Add the syrup
