@@ -49,6 +49,7 @@
 
 # Snacks and desserts
 - [Pandoro](./recipes/pandoro/)
+- [Sorbet](./recipes/sorbet/)
 - [Popcorn](./recipes/popCorn/)
 
 # Drinks
