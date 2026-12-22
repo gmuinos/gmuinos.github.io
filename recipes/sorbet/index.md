@@ -9,6 +9,7 @@
 ### Rest of ingredients
 - 500 grams of blueberries
 - Lemon juice
+- A few mint leaves
 
 ## Steps
 
@@ -28,3 +29,4 @@
 - Place back in the freezer
 
 > Maybe repeat the blending again?
+> Serve with mint leaves
