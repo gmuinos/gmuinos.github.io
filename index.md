@@ -34,7 +34,8 @@
 - [Oven-roasted Potatoes](./recipes/roastedPotatoes/)
 - [Fondant Potatoes](./recipes/fondantPotatoes)
 - [Papas Arrugadas](./recipes/papasArrugadas/)
-- [Baguette](./recipes/baguette/)
+- [Baguette-style Bread](./recipes/baguette/)
+- [Polenta](./recipes/polenta/)
 
 ## Salads and Vegetables
 - [Caprese Salad](./recipes/capreseSalad/)
