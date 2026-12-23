@@ -1,6 +1,6 @@
 # Christmas Eve 2026
 
-## [Menu](https://www.overleaf.com/project/6b2135d09940d7671f957f1a/share#6a7b76a736e92f3c51114cb0a5c4b23aa5e2545194c0ff69)
+## The menu can be checked [here](https://www.overleaf.com/project/6b2135d09940d7671f957f1a/share#6a7b76a736e92f3c51114cb0a5c4b23aa5e2545194c0ff69)
 
 ## 20th
 - ~~Pandoro preferment~~
