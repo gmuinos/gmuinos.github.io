@@ -23,14 +23,13 @@
 - ~~Polenta~~
 - ~~Bread~~
 
-## Morning of 24th
+## 24th
 - Pandoro
 - Bread
-- Sauce of the stew - Add MSG
+- Sauce of the stew - **Add MSG**
 - Tortilla
 - Glühwein
+- Cheese and charcuterie board
 
-> Warm up the plates as well
 
-> Generic red and white in the middle
 
