@@ -18,10 +18,10 @@
 
 ## 23rd
 - ~~Pandoro: Lamination~~
-- Stew
+- ~~Stew~~
 - Sorbet
 - ~~Polenta~~
-- Bread
+- ~~Bread~~
 
 ## Morning of 24th
 - Pandoro
