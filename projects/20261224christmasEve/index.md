@@ -22,10 +22,11 @@
 - ~~Sorbet~~
 - ~~Polenta~~
 - ~~Bread~~
+- ~~Roux~~
 
 ## 24th
 ### Outside
-- Sauce of the stew - **Add MSG**
+- Sauce: Reduce by half, add MSG, add some of the sauce to the roux (it is 90gr in total), return the mix until nice thickness
 - Tortilla
 
 ### Oven
@@ -33,7 +34,6 @@
 - Bread
 
 ### Kitchen
-- Roux
 - Glühwein
 - Cheese and charcuterie board
 
