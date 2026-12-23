@@ -19,17 +19,22 @@
 ## 23rd
 - ~~Pandoro: Lamination~~
 - ~~Stew~~
-- Sorbet
+- ~~Sorbet~~
 - ~~Polenta~~
 - ~~Bread~~
 
 ## 24th
-- Pandoro
-- Bread
+### Outside
 - Sauce of the stew - **Add MSG**
 - Tortilla
+
+### Oven
+- Pandoro
+- Bread
+
+### Kitchen
+- Roux
 - Glühwein
 - Cheese and charcuterie board
-
 
 
