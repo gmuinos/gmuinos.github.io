@@ -3,26 +3,25 @@
 ## pdf in Overleaf
 
 ## 20th
-- Pandoro preferment
+- ~~Pandoro preferment~~
 
 ## 21st
-- Kaaskop:
-  - Cheese: Triple cream, washed-rind, and aged
-  - Charcuterie: Truffle sausage
-  - Chocolate
-- Pandoro: the first dough
+- ~~Kaaskop:~~
+  - ~~Cheese: Triple cream, washed-rind, and aged~~
+  - ~~Charcuterie: Truffle sausage~~
+  - ~~Chocolate~~
+- ~~Pandoro: the first dough~~
 
 ## 22nd
-- Pandoro: The second dough
-- Bread preferment
+- ~~Pandoro: The second dough~~
+- ~~Bread preferment~~
 
 ## 23rd
-- Pandoro: Lamination
+- ~~Pandoro: Lamination~~
 - Stew
 - Sorbet
-- Polenta
+- ~~Polenta~~
 - Bread
-- Pizza dough
 
 ## Morning of 24th
 - Pandoro
