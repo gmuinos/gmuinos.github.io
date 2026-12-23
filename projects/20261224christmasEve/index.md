@@ -26,7 +26,7 @@
 ## Morning of 24th
 - Pandoro
 - Bread
-- Sauce of the stew
+- Sauce of the stew - Add MSG
 - Tortilla
 - Glühwein
 
