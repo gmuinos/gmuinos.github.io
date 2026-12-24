@@ -2,8 +2,6 @@
 
 ## Main Dishes
 
-[Christmas Eve](./projects/20261224christmasEve/)
-
 ### Stews
 - [Brasato al Barolo](./recipes/brasato/)
 - [Guinness Stew](./recipes/guinnessStew/)
