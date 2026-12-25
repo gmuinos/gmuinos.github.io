@@ -10,7 +10,7 @@
 ## Steps
 - Bring the water to boil
 - Add the salt
-- Add the polenta stirring with a whisk constantly[^1]
+- Add the polenta very slowly stirring with a whisk constantly
 - Once incorporated, lower the heat to a minimum stable shimmering, while stirring
 - Cover
 - Grate the cheese
@@ -22,6 +22,3 @@
 - Add cheese and stir
 - Cover and leave it cool down for five minutes
 - Check for saltiness
-
-
-[^1]: Otherwise it will clump. So, it is very important to whisk with one hand while slowly adding the polenta with the other.
