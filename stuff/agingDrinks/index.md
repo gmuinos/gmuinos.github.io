@@ -35,7 +35,7 @@
 
 # Already drunk
 
-## Wines
+## Beers
 
 |Beer|Brewery|Style|Notes|Year|*n*|2026|2027|2028|2029|2030|
 |---|---|---|---|---|---|---|---|---|---|---|
