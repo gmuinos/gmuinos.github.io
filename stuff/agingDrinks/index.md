@@ -26,7 +26,6 @@
 |Beer|Brewery|Style|Notes|Year|*n*|2026|2027|2028|2029|2030|
 |---|---|---|---|---|---|---|---|---|---|---|
 |Old foghorn|Anchor|Barley wine||2021|1|✅|🔶|🔶|🔶|🔶|
-|À l'ancienne|Tilquin|Wild ale|Riesling|2021|1|✅|🔶|🔶|🔶|🔶|
 |Billiard|Frontaal|Stout|Oatmeal|2017|1|✅|✅|🔶|🔶|🔶|
 |Rust|Nevel|Wild ale|Dry-hopped|2023|2|✅|✅|✅|🔶|🔶|
 |Sintel|Nevel|Bière de Garde|Roasted willow bark|2024|2|✅|✅|✅|✅|🔶|
