@@ -37,6 +37,6 @@
 
 ## Wines
 
-|Wine|Producer|Place|Grape|Year|2026|2027|2028|2029|2030|
-|---|---|---|---|---|---|---|---|---|---|
-|Qui l’Eût Cru|Gustave Lorentz|Alsace|<details>Gewürztraminer, pinot gris, sylvaner</details>|2024|🎉✅🎉|🔶|🔶|🔶|🔶|
+|Beer|Brewery|Style|Notes|Year|*n*|2026|2027|2028|2029|2030|
+|---|---|---|---|---|---|---|---|---|---|---|
+|À l'ancienne|Tilquin|Wild ale|Riesling|2021|1|🎉✅🎉|🔶|🔶|🔶|🔶|
