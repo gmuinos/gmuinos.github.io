@@ -42,6 +42,7 @@
 
 
 <details>
+<summary>Previous years</summary>
   
 |Wine|Producer|Place|Grape|Year|2026|2027|2028|2029|2030|
 |---|---|---|---|---|---|---|---|---|---|
