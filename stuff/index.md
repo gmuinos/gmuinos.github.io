@@ -8,6 +8,7 @@
 
 ## Recipes and techniques to explore
 - Ensaladilla rusa
+- Foccaccia 
 - Black garlic puree.
 - Oeufs en cocotte: eggs with cammebert, chives, spinach, cream cheese, and foccaccia stiks with tomato jam.
 - Churros de Pescado
